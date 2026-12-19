@@ -18,7 +18,7 @@
 
 أنا أحمد، مطوّر من مصر. باحب أبني حاجات الناس تستخدمها كل يوم، وتبقى بسيطة من أول مرة. أغلب شغلي عربي: من اليمين للشمال، بخط عربي مريح، ومن غير تعقيد.
 
-### مَسار · المشروع الأساسي
+### مَسار · المشروع الحالي
 
 تطبيق عربي واحد بيجمع الحاجات اللي بتتنسى: العادات، الصلوات والأذكار، مهام الشغل، الفلوس، والملاحظات.
 
@@ -56,7 +56,7 @@ React · Vite · Tailwind CSS · JavaScript / TypeScript · Firebase · Capacito
 
 I'm Ahmed, a developer from Egypt. I like building things people use every day, simple enough to work from the first try. Most of my work is Arabic-first: right to left, comfortable Arabic type, no clutter.
 
-### Masar (مَسار) · main project
+### Masar (مَسار) · current project
 
 One Arabic app for the things that slip: habits, prayers and daily reading, work tasks, money, and notes.
 
